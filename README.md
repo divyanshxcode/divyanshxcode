@@ -1,18 +1,7 @@
 <h1 align="center">Hey! I'm Divyansh<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
 
-<p align="center">
-  <a href="https://labs.nmgdigital.com/">
-    <img
-      src="https://labs.nmgdigital.com/assets/logos/forge-hex.svg"
-      title="Forge NMG Labs Hackathon"
-      alt="Forge NMG Labs Hackathon"
-      width="140"
-      height="140"
-    />
-  </a>
-  <br/>
-  <sub><a href="https://nmgdigital.com/">Forge · NMG Digital</a></sub>
-</p>
+
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/divyanshxcode/"><img height="28" src="./assets/linkedin.png"></a>&nbsp;&nbsp;
@@ -20,12 +9,12 @@
   <a href="https://x.com/divyanshxcode"><img height="28" src="https://upload.wikimedia.org/wikipedia/commons/b/b7/X_logo.jpg"></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=divyanshxcode&label=Profile%20Views&color=blueviolet&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/divyanshxcode?label=Followers&style=social" alt="followers" />
-</p>
 
-<h5 align="center">I don't always test my code, but when I do, I do it in production. (just a joke 🙃)</h5>
+
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=divyanshxcode&theme=0)](https://git-wrapped.com/profiles/divyanshxcode)
+
+
 
 ---
 
@@ -95,6 +84,11 @@
 </picture>
 
 ---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=divyanshxcode&label=Profile%20Views&color=blueviolet&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/divyanshxcode?label=Followers&style=social" alt="followers" />
+</p>
 
 <p align="center">
   <i>"First, solve the problem. Then, write the code." — John Johnson</i>
